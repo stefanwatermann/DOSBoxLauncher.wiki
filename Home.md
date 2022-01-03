@@ -1,7 +1,6 @@
 # DOSBoxLauncher
 
-
-![AppLogo](/Images/AppIcon_128.png)
+![App-logo](https://github.com/stefanwatermann/DOSBoxLauncher/blob/main/Images/AppIcon_128.png)
 
 DOSBoxLauncher configures and starts DOS applications (e.g. games) using an already installed DOSBox app on the system. 
 DOSBox itself is not part of this app and must be installed separately (see https://www.dosbox.com). 
