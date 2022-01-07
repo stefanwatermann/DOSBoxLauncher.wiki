@@ -1,5 +1,3 @@
-# DOSBoxLauncher
-
 ![App-logo](https://github.com/stefanwatermann/DOSBoxLauncher/blob/main/Images/AppIcon_128.png)
 
 DOSBoxLauncher configures and starts DOS applications (e.g. games) using the DOSBox app on the system. 
@@ -8,5 +6,6 @@ A simple configuration with a few parameters is in the foreground. DOSBoxLaunche
 and managing complex collections of DOS applications.
 
 DOSBoxLaunchers interface supports English and German language and runs on MacOS, Windows and Linux.
+
 
 ![](https://github.com/stefanwatermann/DOSBoxLauncher/blob/main/ScreenShots/DOSBoxLauncher_all.png)
