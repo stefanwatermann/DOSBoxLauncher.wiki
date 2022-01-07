@@ -15,7 +15,7 @@ If you start DOSBox Launcher for the first time you have to set-up a few things.
 
 2. Select the DOSBox executable to use when starting games.
 
-If you would like to support development of DOSBox Launcher it would be nice to leave the "send anonymized usage stats" option activated. 
+If you would like to support development of DOSBox Launcher it would be nice to let the "send anonymized usage stats" option activated. 
 
 ### Data privacy disclaimer
 _The "send anonymized usage stats" function is sending small bits of data to a service hosted on my personal web server. I do not share these information with any other party. The data bits do not contain any personal information. Only purpose is to give me an impression of how often the app is used by others than myself._
