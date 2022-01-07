@@ -11,7 +11,4 @@ and managing complex collections of DOS applications.
 
 DOSBoxLaunchers interface supports English and German language and runs on MacOS, Windows and Linux.
 
-![](https://github.com/stefanwatermann/DOSBoxLauncher/blob/main/ScreenShots/DOSBoxLauncher_EN.png)
-![](https://github.com/stefanwatermann/DOSBoxLauncher/blob/main/ScreenShots/DOSBoxLauncher_windows.png)
-![](https://github.com/stefanwatermann/DOSBoxLauncher/blob/main/ScreenShots/DOSBoxLauncher_linux.png)
-
+![](https://github.com/stefanwatermann/DOSBoxLauncher/blob/main/ScreenShots/DOSBoxLauncher_all.png)
