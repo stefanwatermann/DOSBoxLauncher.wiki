@@ -1,14 +1,28 @@
-# Preparation
+# Preparation, according to your platform
 1. Download and install DOSBox ([www.dosbox.com](https://www.dosbox.com)) if not already done. 
 2. Download and run DOSBox Laucher.
 
 # Configuration
 If you start DOSBox Launcher for the first time you have to set-up a few things.
-1. Select the _base-folder_ where you will store your DOS games. Put each game into a separate folder.<br/>
+1. Select the _base-folder_ where you will store your DOS games. Put each game into a separate folder underneath.<br/>
    Example folder structure:<br/>
-   
+   <pre>
+   \DOS-Games       &lt;- <i>base-folder</i>
+      \First Game
+      \Next Game
+      \...
+   </pre>
 
 2. Select the DOSBox executable to use when starting games.
 
+If you would mind to support development of DOSBox Launcher it would be nice to leave the "send usage " option activated
+
 # Add/Edit Game
+Click the "Add" button to your frst game configuration. Fill out at least the fields
+- Name of game
+- Folder to mount as C:\
+- start executable
+
+_Hint: If you first click the "select folder" (...) button next to the "Folder to mount as C:\" field, the "Name of game" field will be set to the folder name automatically._
+
 The main window shows a list of the configured DOS applications / games. A double click starts the respective game.
