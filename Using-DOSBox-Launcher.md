@@ -18,14 +18,15 @@ If you start DOSBox Launcher for the first time you have to set-up a few things.
 If you would mind to support development of DOSBox Launcher it would be nice to leave the "send anonymized usage stats" option activated. 
 
 ### Data privacy disclaimer
-The "send anonymized usage stats" function is sending small peaces of data to a service hosted on my personal web server. I do not share these information with any other party. The data peaces do not contain any personal information. Only purpose is to give me an impression of how often the app is used by others than myself.
+_The "send anonymized usage stats" function is sending small peaces of data to a service hosted on my personal web server. I do not share these information with any other party. The data peaces do not contain any personal information. Only purpose is to give me an impression of how often the app is used by others than myself._
 
 ## Add/Edit Game
-Click the "Add" button to your frst game configuration. Fill out at least the fields
+Click the "Add" button to set-up your first game configuration. Fill out at least the fields
 - Name of game
 - Folder to mount as C:\
 - start executable
 
 _Hint: If you first click the "select folder" (...) button next to the "Folder to mount as C:\" field, the "Name of game" field will be set to the folder name automatically._
 
-The main window shows a list of the configured DOS applications / games. A double click starts the respective game.
+## Run game
+The main window shows a list of the configured DOS applications / games. A double click on a game entry starts the respective game.
