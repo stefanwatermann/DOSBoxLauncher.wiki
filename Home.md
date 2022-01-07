@@ -1,5 +1,3 @@
-WORK IN PROGRESS
-
 # DOSBoxLauncher
 
 ![App-logo](https://github.com/stefanwatermann/DOSBoxLauncher/blob/main/Images/AppIcon_128.png)
