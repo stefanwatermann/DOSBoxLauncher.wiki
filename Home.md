@@ -1,6 +1,6 @@
 ![App-logo](https://github.com/stefanwatermann/DOSBoxLauncher/blob/main/Images/AppIcon_128.png)
 
-**DOSBox Launcher** is a simple UI to configure and start DOS applications (e.g. games) using the DOSBox app on the system. 
+**DOSBox Launcher** provides a simple GUI to configure and start DOS applications (e.g. games) using the DOSBox app on the system. 
 DOSBox itself is **not** part of this app and must be installed separately (see https://www.dosbox.com). 
 
 A simple configuration with a few parameters is in the foreground. DOSBoxLauncher is therefore less suitable for cataloging 
