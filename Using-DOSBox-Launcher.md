@@ -1,6 +1,6 @@
 ## Preparation, according to your platform
 1. Download and install DOSBox ([www.dosbox.com](https://www.dosbox.com)) if not already done. 
-2. Download and run DOSBox Laucher.
+2. Download and run [DOSBox Launcher](https://github.com/stefanwatermann/DOSBoxLauncher/releases).
 
 ## Configuration
 If you start DOSBox Launcher for the first time you have to set-up a few things.
