@@ -8,6 +8,8 @@ and managing complex collections of DOS applications.
 
 DOSBox Launchers interface supports English and German language and runs on MacOS, Windows and Linux.
 
+### DOSBox Launcher on MacOS Catalina
+![](https://github.com/stefanwatermann/DOSBoxLauncher/blob/main/ScreenShots/DOSBoxLauncher_MacOS.png)
 
 ### DOSBox Launcher on Windows 11
 ![](https://github.com/stefanwatermann/DOSBoxLauncher/blob/main/ScreenShots/DOSBoxLauncher_windows11.png)
